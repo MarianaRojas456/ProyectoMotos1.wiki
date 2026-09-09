@@ -2,5 +2,5 @@
 
 [Requerimientos](Requerimientos)
 
-[Vist conceptual](Requerimientos)
+[Vista conceptual](Vistaconceptual)
  
