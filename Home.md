@@ -2,10 +2,10 @@
 Este proyecto es una aplicacion para gestionar v25 pacas de motos
 ### Componentes tecnicos
 * lenguaje java
-* JEX26
-* Interfaz swing
+* JDK26
+* Interfaz JFrame
 
-Desarrollado por: Mariana Rojas Rivea(Estudiante de ingenieria de sistemas, semestre 4)
+Desarrollado por: Mariana Rojas Rivera (Estudiante de ingenieria de sistemas, semestre 4)
 
-Asesorado por: Giovanni Brieño
+Asesorado por: Giovanny Brieño
   
